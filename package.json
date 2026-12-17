@@ -2,9 +2,8 @@
   "name": "com.halfhumangames.nodemap",
   "version": "1.0.1",
   "displayName": "HHG - Node Map",
-  "description": "Common dependencies for our Unity packages",
-  "unity": "2020.3",
-  "unityRelease": "6f1",
+  "description": "Procedural node map generation and rendering",
+  "unity": "6000.0",
   "documentationUrl": "https://github.com/HalfHumanGames/HHG.NodeMap/blob/main/README.md",
   "changelogUrl": "https://github.com/HalfHumanGames/HHG.NodeMap/blob/main/CHANGELOG.md",
   "licensesUrl": "https://github.com/HalfHumanGames/HHG.NodeMap/blob/main/LICENSE",
@@ -21,5 +20,12 @@
   },
   "dependencies": {
     "com.halfhumangames.common": "1.0.1"
-  }
+  },
+  "samples": [
+    {
+      "displayName": "Samples",
+      "description": "Sample node map scene, settings, node assets, prefabs and icons.",
+      "path": "Samples~/Samples"
+    }
+  ]
 }
